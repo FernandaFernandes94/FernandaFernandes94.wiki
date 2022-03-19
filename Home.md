@@ -1,11 +1,19 @@
+<div align="center">
+<img src="https://media3.giphy.com/media/MdA16VIoXKKxNE8Stk/200w.webp?cid=ecf05e478me6ujvs5295ragzy48t60e5b8m7yr9a0a04s04d&rid=200w.webp&ct=g" width="300px" />
+</div>
+
 <h1>
 Meu Perfil de Estudos de <strong>JavaScript</strong>
 </h1>
- 
+
+
+<br>
 <div  align="left">
-  <a href="https://github.com/b1doia">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=b1doia&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=b1doia&layout=compact&langs_count=7&theme=dark"/>
+  <a href="https://github.com/FernandaFernandes94">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=FernandaFernandes94&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FernandaFernandes94&layout=compact&langs_count=7&theme=dark"/>
+
 </div>
 
 <div style="display: inline_block">
