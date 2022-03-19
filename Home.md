@@ -4,5 +4,15 @@ Meu Perfil de Estudos de <strong>JavaScript</strong>
  
 
 <div style="display: inline_block">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.14.0/devicon.min.css">
+
+<h1>Linguagens</h1>
+<img align="center" alt="Aqui tem um codigo JS" height="30" width="40"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" 
+/>
+<img align="center" alt="Aqui tem um codigo JS" height="30" width="40"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" 
+/>
+<img align="center" alt="Aqui tem um codigo JS" height="30" width="40"
+ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" 
+/>
 </div>
